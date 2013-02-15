@@ -16,7 +16,7 @@ To import word list data from a WordSurv 6 database, follow these steps:
 
 ## Import word lists from Excel
 
-Word lists stored in an Excel spreadsheet must first be saved as a tab-delimited text file before it can be imported into Cog. The word lists must organized in a certain way before saving them to a text file. The columns must be word glosses and the rows must be language varieties. The first row contains the actual gloss names. The second column contains the categories (part-of-speech) for each gloss. The categories are optional. If you do not wish to include them, then just leave the second column blank. The first column contains the language variety names. Here is an example:
+Word lists stored in an Excel spreadsheet must first be saved as a tab-delimited text file before it can be imported into Cog. The word lists must organized in a certain way before saving them to a text file. The columns must be word glosses and the rows must be language varieties. The first row contains the actual gloss names. The second row contains the categories (part-of-speech) for each gloss. The categories are optional. If you do not wish to include them, then just leave the second row blank. The first column contains the language variety names. Here is an example:
 
 <table>
   <tr>
