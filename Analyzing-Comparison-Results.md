@@ -1,0 +1,19 @@
+Cog provides a number of tools for analyzing the results of a comparison. These tools help you to visualize the results from many different perspectives. These tools can be found in the **Analyze** area.
+
+## Hierarchical graph
+A hierarchical graph is used to display the genetic relatedness of language varieties based on computed lexical/phonetic similarity.
+
+Cog can display the graph as either a **Dendrogram** or a **Tree**. The **Dendrogram** is useful for displaying rooted trees. The **Tree** option displays the graph as a radial tree. This is useful for displaying unrooted trees. You can select which display method you want by clicking on the corresponding option in the tasks sidebar.
+
+Cog provides two methods for computing the tree, **UPGMA** and **Neighbor-joining**. The [UPGMA](http://en.wikipedia.org/wiki/UPGMA) method has been used extensively in bioinformatics and comparative linguistics to construct a rooted tree based on a pairwise similarity matrix. Its main weakness is that it assumes a constant rate of evolution. The [Neighbor-joining](http://en.wikipedia.org/wiki/Neighbor_joining) method is also used extensively and does not suffer from the same issues that UPGMA does. In this regard, it is generally considered to produce superior results. It also differs from UPGMA in that it produces an unrooted tree. You can select the desired method by clicking on the option in the tasks sidebar.
+
+## Network graph
+The network graph lays out the language varieties, where similar varieties will tend to cluster together. Cog uses a multidimensional scaling technique called [Stress majorization](http://en.wikipedia.org/wiki/Stress_majorization) to generate the graph. Edges are drawn between varieties that meet a specified similarity threshold. This graph allows you to quickly see clusters of similar varieties and how they might be connected. You can adjust the threshold by changing the **Edge filter** setting displayed at the bottom of the graph.
+
+## Geographical
+Cog provides a geographical map where you can mark the locations that different language varieties are spoken. You can mark the regions directly in Cog or import them from another application, such as Google Earth. To mark a region, click on the **Region** tool ![Alt Region tool](polygon-icon.png) at the top of the map. When the **Region** tool is selected, each point that you click on the map will add another point to the region. To complete the region, click on the first point, which closes the region. A dialog will appear asking you to select the language variety for this region and any description that you wish to associate with this region. To import regions, click on **Import regions** in the tasks sidebar.
+
+After you have performed a comparison, Cog will cluster the varieties based on the specified similarity threshold. All of the variety regions that are in the same cluster will be displayed using the same color. This allows you to see how similar varieties are geographically related. You can adjust the threshold by changing the **Cluster threshold** setting displayed at the bottom of the map.
+
+## Global correspondences
+The global correspondences chart displays all of the segments that occur in a particular syllable position across all word lists. They are laid out by place of articulation and manner of articulation for consonants and height and backness for vowels. Edges indicate that at least one correspondence has occurred between those two segments. The thickness of the edge indicates the number of correspondences. If you click on an edge, all of the word pairs where this correspondence occurs are displayed in the **Observed word pairs** section. This chart allows you to get a good sense of correspondences that occur across multiple variety pairs. You can select the syllable position that you are interested in viewing by clicking on the corresponding option in the tasks sidebar.
