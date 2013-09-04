@@ -7,10 +7,9 @@ If you have not entered your word lists into another application, you can manual
 If you have already captured the word lists in another software program, such as WordSurv or Excel, you can import the existing data into Cog.
 
 ### Importing from WordSurv 6
+To import word lists from a WordSurv 6 database, follow these steps:
 
-To import word list data from a WordSurv 6 database, follow these steps:
-
-1. Open the database in WordSurv.
+1. Open the database in WordSurv 6.
 2. On the **File** menu, click **Export/Survey/To XML File**.
 3. Choose the survey that you wish to export by selecting it in the **Name** drop-down box, then click **Export**.
 4. Take note of where you save the XML file so that you can find it when you import it to Cog.
@@ -19,8 +18,18 @@ To import word list data from a WordSurv 6 database, follow these steps:
 8. Select **WordSurv 6 XML** in the file type drop-down box at the bottom right of the dialog.
 9. Navigate to the directory where you saved the XML file, select it, then click **Open**.
 
-### Importing from Excel
+### Importing from WordSurv 7
+To import word lists from a WordSurv 7 database, follow these steps:
 
+1. Open the database in WordSurv 7.
+2. On the **File** menu, click **Export/Survey/CSV**.
+3. Take note of where you save the CSV file so that you can find it when you import it to Cog.
+4. Open a new project in Cog.
+5. On the **Word lists** view, click **Import word lists** in the tasks sidebar.
+6. Select **WordSurv 7 CSV** in the file type drop-down box at the bottom right of the dialog.
+7. Navigate to the directory where you saved the CSV file, select it, then click **Open**.
+
+### Importing from Excel
 Word lists stored in an Excel spreadsheet must first be saved as a tab-delimited or comma-delimited text file before it can be imported into Cog. The word lists must organized in one of two ways before saving them to a text file. You can either organize your word lists with glosses as columns and varieties as rows, or the opposite, with word varieties as columns and glosses as rows. The first row and column are headers and should contain the glosses and variety names. You can include categories (parts-of-speech) as well. The categories would be on the second row if each column represents a gloss, or on the second column if each row represents a gloss. If you do not wish to include them, then just do not include that row or column. Here is an example where columns represent glosses and rows represent varieties and categories are included:
 
 <table>

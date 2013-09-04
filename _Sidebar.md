@@ -1,5 +1,5 @@
-* [Tutorial](wiki/Tutorial)
-	- [Inputting word lists](wiki/Inputting-Word-Lists)
-	- [Preparing word lists](wiki/Preparing-Word-Lists)
-	- [Comparing word lists](wiki/Comparing-Word-Lists)
-	- [Analyzing comparison results](wiki/Analyzing-Comparison-Results)
+* [[Cog Tutorial|Cog-Tutorial]]
+	- [[Inputting word lists|Inputting-Word-Lists]]
+	- [[Preparing word lists|Preparing-Word-Lists]]
+	- [[Comparing word lists|Comparing-Word-Lists]]
+	- [[Analyzing comparison results|Analyzing-Comparison-Results]]

@@ -1,3 +1,3 @@
 Welcome to the Cog Documentation Wiki!
 
-[Tutorial](wiki/Tutorial)
+[Tutorial](wiki/Cog-Tutorial)
