@@ -1,4 +1,4 @@
-Cog compares varieties in a pairwise fashion. Cog will compare every variety with every other variety. Cog will automatically perform the following tasks for each variety pair:
+Cog compares varieties in a pairwise fashion. This means that every variety will be compared with every other variety. During comparison, the following tasks are automatically performed for each variety pair:
 
 1. Align and compute a phonetic similarity for each word pair
 2. Identify regular sound correspondences
@@ -23,7 +23,7 @@ Once you have reviewed the comparison results and determined any incorrect decis
 ### Alignment
 As you would expect, the **Alignment** section contains all of the settings for the alignment and phonetic similarity method.
 
-* **Alignment mode**: used to determine what part of the word pair Cog will align. By default, this is set to **Full**, which means that the entire word pair will be aligned. You might want to change this setting useful you have not identified the stem/root of your words yet.
+* **Alignment mode**: used to determine what part of the word pair Cog will align. By default, this is set to **Full**, which means that the entire word pair will be aligned. You might want to change this setting if you have not identified the stem/root of your words yet.
 * **Enable expansion/compression**: if this option is enabled, Cog will attempt to align two successive segments with a single segment. This is normally not useful because the syllabification process will already have grouped successive segments into complex segments.
 * **Features**: This table list the weights that Cog uses to calculate the phonetic similarity between two segments.
 * **Contextual sound classes**: If you wish you can specify sound classes that Cog will look for in the environment of sound correspondences. If contextual sound classes are specified, the **Sound changes** section in the **Variety pairs** view will indicate the environment in which the correspondence occurred.
