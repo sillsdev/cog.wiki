@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 - [[Cog Tutorial|Cog-Tutorial]]
 	- [[Inputting word lists|Inputting-Word-Lists]]
 	- [[Preparing word lists|Preparing-Word-Lists]]
