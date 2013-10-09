@@ -3,6 +3,7 @@
 	- [[Preparing word lists|Preparing-Word-Lists]]
 	- [[Comparing word lists|Comparing-Word-Lists]]
 	- [[Analyzing comparison results|Analyzing-Comparison-Results]]
+---
 - [[Settings Reference|Settings-Reference]]
 	- [[Input settings|Input-Settings]]
 	- [[Comparison settings|Comparison-Settings]]
