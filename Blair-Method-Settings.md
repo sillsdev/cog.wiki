@@ -7,7 +7,12 @@ If this setting is checked, then insertions or deletions that occur regularly (3
 If this setting is checked, then consonants that correspond regularly (3 or more times) will be considered category 1, even if the correspondence is not marked as "phonetically similar".
 
 ## Ignored correspondences
-Any correspondences included in this table will not be categorized and therefore ignored. A segment can be marked as word-initial or word-final by including the hash character (#) before or after the segment. A dash (-) can be used to indicate an insertion/deletion of a segment.
+Any correspondences included in this table will not be categorized and therefore ignored. The following special characters can be used to constrain the matching of a correspondence:
+
+* **-** or **\_**: indicates an insertion/deletion of a segment.
+* **#**: can be placed before or after a segment to mark it as word-initial or word-final.
+* **C**: can be placed before or after a segment to indicate a consonant in the segment's environment.
+* **V**: can be placed before or after a segment to indicate a vowel in the segment's environment.
 
 ## Similar vowels/consonants
 Cog provides two methods for indicating "phonetically similar" segments: **Threshold** and **List**.
@@ -22,10 +27,10 @@ This setting is the threshold for correspondences. The default value roughly inc
 This method allows one to explicitly list all correspondences which are considered "phonetically similar".
 
 #### Correspondences
-This table includes all correspondences which are considered "phonetically similar". A segment can be marked as word-initial or word-final by including the hash character (#) before or after the segment. A dash (-) can be used to indicate an insertion/deletion of a segment.
+This table includes all correspondences which are considered "phonetically similar". See [Ignored correspondences](#Ignored-correspondences) for the list of available special characters.
 
-#### Generate diphthongs
-Listing all vowel-to-diphthong correspondences can be tedious, because of the many possible diphthongs that could exist. If this setting is checked, then a vowel will be considered "phonetically similar" to a diphthong if the diphthong contains a vowel that it is explicitly marked as being "phonetically similar" to. For example, [a] would be considered "phonetically similar" to [oe] if there is a correspondence between [a] and [o] or [e] in the **Correspondences** table. This setting is only available in the **Similar vowels** section.
+#### Similar digraphs are implicit
+Listing all segment-to-digraph correspondences can be tedious, because of the many possible digraphs that could exist. If this setting is checked, then a segment will be considered "phonetically similar" to a digraph if the digraph contains a segment that it is explicitly marked as being "phonetically similar" to. For example, [a] would be considered "phonetically similar" to [oe] if there is a correspondence between [a] and [o] or [e] in the **Correspondences** table.
 
 ## References
 <ol>
