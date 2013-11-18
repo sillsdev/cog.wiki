@@ -27,7 +27,7 @@ This setting is the threshold for correspondences. The default value roughly inc
 This method allows one to explicitly list all correspondences which are considered "phonetically similar".
 
 #### Correspondences
-This table includes all correspondences which are considered "phonetically similar". See [Ignored correspondences](#Ignored-correspondences) for the list of available special characters.
+This table includes all correspondences which are considered "phonetically similar". See [Ignored correspondences](#ignored-correspondences) for the list of available special characters.
 
 #### Similar digraphs are implicit
 Listing all segment-to-digraph correspondences can be tedious, because of the many possible digraphs that could exist. If this setting is checked, then a segment will be considered "phonetically similar" to a digraph if the digraph contains a segment that it is explicitly marked as being "phonetically similar" to. For example, [a] would be considered "phonetically similar" to [oe] if there is a correspondence between [a] and [o] or [e] in the **Correspondences** table.
