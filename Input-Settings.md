@@ -16,22 +16,20 @@ This table represents the sonority scale that the automatic syllabifier utilizes
 By default, the automatic syllabifier algorithm will not handle height-harmonic diphthongs where the individual components have the same sonority, since it will see this as a sonority trough. If this setting is checked, the syllabifier will consider vowels with the same sonority as part of the same syllable, thereby enabling support for height-harmonic diphthongs.
 
 ## Automatic stemmer
-The automatic stemmer attempts to identify affixes and strip them off so that only roots/stems are compared. The stemmer must identify affixes with very little information. The algorithm calculates three different measures which are combined into a final confidence score for each candidate affix. The three measures are:
+The automatic stemmer attempts to identify affixes and strip them off so that only roots/stems are compared. The stemmer must identify affixes with very little information. The algorithm calculates four different measures which are combined into a final confidence score for each candidate affix. The three measures are:
 
-1. Probability of occurrence: a conditional probability distribution of occurrence given affix length is estimated based on the observed frequencies for all affixes. The conditional probability distribution is smoothed using Simple Good-Turing Smoothing.<sup><a href="#ref4">[4]</a></sup> This provides a good measure of how frequently the affix occurs.
+1. Frequency: a weighted frequency of occurrence.
 2. Random adjustment: the probability of occurrence for an affix is compared against the probability of occurrence of the same sequence of segments occurring as a non-affix. This measure is used to determine if a sequence of segments tends to occur together within the language or not.
-3. Curve drop: an n-gram model is computed to determine the probability of a segment proceeding a suffix or succeeding a prefix. The probability distribution of all observed segments in any context is compared against the probability distribution of all segments in the context of an affix. If the distributions are similar, it indicates that the affix is likely a true affix and not a subsequence of a true affix.
+3. Curve drop: the segment with the highest probability of proceeding a suffix or succeeding a prefix is determined. This probability is compared to the probability of the segment occurring anywhere. If the probabilities are similar, it indicates that the affix is likely a true affix and not a substring of a true affix.
+4. Syllable adjustment: affixes which occur at syllable breaks are given more weight.
 
-The three measures a given equal weight when computing the final confidence score, which is a value between 0.0 and 1.0. The algorithm is an improved version of Hammarström's proposal for an unsupervised stemming algorithm.<sup><a href="#ref5">[5]</a></sup>
+The four measures are given equal weight when computing the final confidence score. The algorithm is a modified version of Hammarström's proposal for an unsupervised stemming algorithm.<sup><a href="#ref5">[5]</a></sup>
 
 ### Affix threshold
 This setting is the threshold of the confidence score that is calculated for each candidate affix. If a candidate affix's confidence score meets or exceeds this threshold, then it is considered an affix and stripped from all words in the language variety. If the stemmer is being too conservative, then this threshold can be reduced to allow more candidates to be considered true affixes. This value should be determined by experimentation.
 
 ### Maximum affix length
 This value is the maximum allowable affix length that the stemmer will consider.
-
-### Category required
-If this setting is checked, then candidate affixes that meet the specified threshold, but do not occur in a specific category at least 75% of the time, will not be considered affixes.
 
 ## References
 <ol>
