@@ -17,6 +17,8 @@ The likely cognates and non-cognates are listed along with each word pair's alig
 
 Cog will also list the sound correspondences in the **Sound changes** section. Each group in this table represents the list of possible sound correspondences for a segment in one of the varieties. Cog uses a statistical method when identifying sound correspondences, which calculates the probability of a particular segment in one variety changing into another segment in the other variety. If you select a particular correspondence, all occurrences of that correspondence will be highlighted in the **Likely cognates** and **Likely non-cognates** sections.
 
+The **Multiple Word Alignment** view allows you to quickly compare all words for a particular meaning. This view aligns the segments of all words with the same meaning. It also groups the words into cognate sets based on word pairs that were identified as cognates.
+
 ## Refining the comparison settings
 Once you have reviewed the comparison results and determined any incorrect decisions, you can adjust the settings to improve the comparison. To view and modify the comparison settings, navigate to the **Settings** view in the **Compare** area. The settings are divided into three sections: **Alignment**, **Sound correspondence induction**, and **Likely cognate identification**. Only a basic overview of the available settings will be provided in this tutorial.
 
