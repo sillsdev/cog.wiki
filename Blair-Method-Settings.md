@@ -15,21 +15,15 @@ Any correspondences included in this table will not be categorized and therefore
 * **V**: can be placed before or after a segment to indicate a vowel in the segment's environment.
 
 ## Similar vowels/consonants
-Cog provides two methods for indicating "phonetically similar" segments: **Threshold** and **List**.
+Cog provides two ways of indicating "phonetically similar" segments: a phonetic distance threshold and an explicit list. Two segments are considered "phonetically similar" if their phonetic distance meets the specified threshold **OR** if they are specified in the correspondence list.
 
-### Threshold
-This method provides a way to indicate which segments are phonetically similar without explicitly specifying all correspondences. A phonetic distance is calculated using the formula presented [here](Comparison-Settings#Features). If the distance is less than or equal to the specified threshold, then the segments are considered "phonetically similar".
+### Distance threshold
+This setting provides a way to indicate which segments are phonetically similar without explicitly specifying all correspondences. A phonetic distance is calculated using the formula presented [here](Comparison-Settings#Features). If the distance is less than or equal to the specified threshold, then the segments are considered "phonetically similar". The default value roughly includes all segments which differ by only one phonological feature. This threshold should be set to 0 if a user wishes to specify all "phonetically similar" segments manually.
 
-#### Distance threshold
-This setting is the threshold for correspondences. The default value roughly includes all segments which differ by only one phonological feature.
+### Correspondences
+This table allows one to explicitly list all correspondences which are considered "phonetically similar". See [Ignored correspondences](Blair-Method-Settings#ignored-correspondences) for the list of available special characters.
 
-### List
-This method allows one to explicitly list all correspondences which are considered "phonetically similar".
-
-#### Correspondences
-This table includes all correspondences which are considered "phonetically similar". See [Ignored correspondences](Blair-Method-Settings#ignored-correspondences) for the list of available special characters.
-
-#### Similar digraphs are implicit
+### Similar digraphs are implicit
 Listing all segment-to-digraph correspondences can be tedious, because of the many possible digraphs that could exist. If this setting is checked, then a segment will be considered "phonetically similar" to a digraph if the digraph contains a segment that it is explicitly marked as being "phonetically similar" to. For example, [a] would be considered "phonetically similar" to [oe] if there is a correspondence between [a] and [o] or [e] in the **Correspondences** table.
 
 ## References

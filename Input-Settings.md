@@ -23,7 +23,7 @@ The automatic stemmer attempts to identify affixes and strip them off so that on
 3. Curve drop: the segment with the highest probability of proceeding a suffix or succeeding a prefix is determined. This probability is compared to the probability of the segment occurring anywhere. If the probabilities are similar, it indicates that the affix is likely a true affix and not a substring of a true affix.
 4. Syllable adjustment: affixes which occur at syllable breaks are given more weight.
 
-The four measures are given equal weight when computing the final confidence score. The algorithm is a modified version of Hammarström's proposal for an unsupervised stemming algorithm.<sup><a href="#ref5">[5]</a></sup>
+The four measures are given equal weight when computing the final confidence score. The algorithm is a modified version of Hammarström's proposal for an unsupervised stemming algorithm.<sup><a href="#ref4">[4]</a></sup>
 
 ### Affix threshold
 This setting is the threshold of the confidence score that is calculated for each candidate affix. If a candidate affix's confidence score meets or exceeds this threshold, then it is considered an affix and stripped from all words in the language variety. If the stemmer is being too conservative, then this threshold can be reduced to allow more candidates to be considered true affixes. This value should be determined by experimentation.
@@ -36,6 +36,5 @@ This value is the maximum allowable affix length that the stemmer will consider.
 <li id="ref1">Selkirk, E. (1984). On the Major Class Features and Syllable Theory. In M. Aronoff & R. T. Oerhle (Eds.) <i>Language Sound Structure</i> (pp. 107-136). Cambridge, MA: MIT Press.</li>
 <li id="ref2">Selkirk, E. (1981). English Compounding and the Theory of Word Structure. In M. Moortgat, H. Van der Hulst, & T. Hoestra (Eds.) <i>The Scope of Lexical Rules</i> (pp. 229-277). Dordrecht: Foris.</li>
 <li id="ref3">Iacoponi, L. & Savy, R. (2011). Sylli: Automatic Phonological Syllabification for Italian. In P. Cosi, R. De Mori, G. Di Fabbrizio, & R. Pieraccini (Eds.) <i>Proceedings of INTERSPEECH 2011</i> (pp. 641-644). Florence, Italy: ISCA.</li>
-<li id="ref4">Gale, W. A. & Sampson, G. (1995). Good-Turing Frequency Estimation without Tears. <i>Journal of Quantitative Linguistics, 2</i>(3), 217-237.</li>
-<li id="ref5">Hammarström, H. (2006). A Naive Theory of Affixation and an Algorithm for Extraction. In <i>Proceedings of SIGPHON 2006</i> (pp. 79-88). Stroudsburg, PA: ACL.</li>
+<li id="ref4">Hammarström, H. (2006). A Naive Theory of Affixation and an Algorithm for Extraction. In <i>Proceedings of SIGPHON 2006</i> (pp. 79-88). Stroudsburg, PA: ACL.</li>
 </ol>
