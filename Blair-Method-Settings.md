@@ -23,8 +23,8 @@ This setting provides a way to indicate which segments are phonetically similar 
 ### Correspondences
 This table allows one to explicitly list all correspondences which are considered "phonetically similar". See [Ignored correspondences](Blair-Method-Settings#ignored-correspondences) for the list of available special characters.
 
-### Similar digraphs are implicit
-Listing all segment-to-digraph correspondences can be tedious, because of the many possible digraphs that could exist. If this setting is checked, then a segment will be considered "phonetically similar" to a digraph if the digraph contains a segment that it is explicitly marked as being "phonetically similar" to. For example, [a] would be considered "phonetically similar" to [oe] if there is a correspondence between [a] and [o] or [e] in the **Correspondences** table.
+### Check components of consonant clusters/polyphthongs for similar segments
+Listing all segment-to-cluster or cluster-to-cluster correspondences can be tedious, because of the many possible segment clusters that could exist. If this setting is checked, then a segment will be considered "phonetically similar" to a segment cluster if the cluster contains a segment that it is explicitly marked as being "phonetically similar" to. For example, [a] would be considered "phonetically similar" to [oe] if there is a correspondence between [a] and [o] or [e] in the **Correspondences** table.
 
 ## References
 <ol>
