@@ -28,5 +28,5 @@ Listing all segment-to-cluster or cluster-to-cluster correspondences can be tedi
 
 ## References
 <ol>
-<li id="ref1">Blair, F. (1990). <i>Survey on a Shoestring</i>. Dallas: SIL.</li>
+<li id="ref1" name="ref1">Blair, F. (1990). <i>Survey on a Shoestring</i>. Dallas: SIL.</li>
 </ol>

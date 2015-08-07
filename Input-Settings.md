@@ -33,8 +33,8 @@ This value is the maximum allowable affix length that the stemmer will consider.
 
 ## References
 <ol>
-<li id="ref1">Selkirk, E. (1984). On the Major Class Features and Syllable Theory. In M. Aronoff & R. T. Oerhle (Eds.) <i>Language Sound Structure</i> (pp. 107-136). Cambridge, MA: MIT Press.</li>
-<li id="ref2">Selkirk, E. (1981). English Compounding and the Theory of Word Structure. In M. Moortgat, H. Van der Hulst, & T. Hoestra (Eds.) <i>The Scope of Lexical Rules</i> (pp. 229-277). Dordrecht: Foris.</li>
-<li id="ref3">Iacoponi, L. & Savy, R. (2011). Sylli: Automatic Phonological Syllabification for Italian. In P. Cosi, R. De Mori, G. Di Fabbrizio, & R. Pieraccini (Eds.) <i>Proceedings of INTERSPEECH 2011</i> (pp. 641-644). Florence, Italy: ISCA.</li>
-<li id="ref4">Hammarström, H. (2006). A Naive Theory of Affixation and an Algorithm for Extraction. In <i>Proceedings of SIGPHON 2006</i> (pp. 79-88). Stroudsburg, PA: ACL.</li>
+<li id="ref1" name="ref1">Selkirk, E. (1984). On the Major Class Features and Syllable Theory. In M. Aronoff & R. T. Oerhle (Eds.) <i>Language Sound Structure</i> (pp. 107-136). Cambridge, MA: MIT Press.</li>
+<li id="ref2" name="ref2">Selkirk, E. (1981). English Compounding and the Theory of Word Structure. In M. Moortgat, H. Van der Hulst, & T. Hoestra (Eds.) <i>The Scope of Lexical Rules</i> (pp. 229-277). Dordrecht: Foris.</li>
+<li id="ref3" name="ref3">Iacoponi, L. & Savy, R. (2011). Sylli: Automatic Phonological Syllabification for Italian. In P. Cosi, R. De Mori, G. Di Fabbrizio, & R. Pieraccini (Eds.) <i>Proceedings of INTERSPEECH 2011</i> (pp. 641-644). Florence, Italy: ISCA.</li>
+<li id="ref4" name="ref4">Hammarström, H. (2006). A Naive Theory of Affixation and an Algorithm for Extraction. In <i>Proceedings of SIGPHON 2006</i> (pp. 79-88). Stroudsburg, PA: ACL.</li>
 </ol>

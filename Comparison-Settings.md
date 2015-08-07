@@ -49,10 +49,10 @@ Currently, Cog provides three methods for identifying likely cognates.
 
 ## References
 <ol>
-<li id="ref1">Levenshtein, V. (1966). Binary Codes Capable of Correcting Deletions, Insertions, and Reversals. <i>Soviet Physics Doklady, 10</i>(8), 707–710.</li>
-<li id="ref2">Kondrak, G. (2000). A New Algorithm for the Alignment of Phonetic Sequences. In <i>Proceedings of NAACL 2000</i> (pp. 288-295). Seattle, WA: ACL.</li>
-<li id="ref3">Dempster, A. P., Laird, N. M., & Rubin, D. B. (1977). Maximum Likelihood from Incomplete Data via the EM Algorithm. <i>Journal of the Royal Statistical Society, Series B, 39</i>(1), 1-38.</li>
-<li id="ref4">Witten, I. H. & Bell, T. C. (1991). The Zero-frequency Problem: Estimating the Probabilities of Novel Events in Adaptive Text Compression. <i>IEEE Transactions on Information Theory, 37</i>, 1085-1094.</li>
-<li id="ref5">Melamed, I. (2000). Models of Translational Equivalence among Words. <i>Computational Linguistics, 26</i>(2), 221-249.</li>
-<li id="ref6">Kondrak, G. (2002). Determining Recurrent Sound Correspondences by Inducing Translational Models. In <i>Proceedings of COLING 2002</i> (pp. 1-7). Stroudsburg, PA: ACL.</li>
+<li id="ref1" name="ref1">Levenshtein, V. (1966). Binary Codes Capable of Correcting Deletions, Insertions, and Reversals. <i>Soviet Physics Doklady, 10</i>(8), 707–710.</li>
+<li id="ref2" name="ref2">Kondrak, G. (2000). A New Algorithm for the Alignment of Phonetic Sequences. In <i>Proceedings of NAACL 2000</i> (pp. 288-295). Seattle, WA: ACL.</li>
+<li id="ref3" name="ref3">Dempster, A. P., Laird, N. M., & Rubin, D. B. (1977). Maximum Likelihood from Incomplete Data via the EM Algorithm. <i>Journal of the Royal Statistical Society, Series B, 39</i>(1), 1-38.</li>
+<li id="ref4" name="ref4">Witten, I. H. & Bell, T. C. (1991). The Zero-frequency Problem: Estimating the Probabilities of Novel Events in Adaptive Text Compression. <i>IEEE Transactions on Information Theory, 37</i>, 1085-1094.</li>
+<li id="ref5" name="ref5">Melamed, I. (2000). Models of Translational Equivalence among Words. <i>Computational Linguistics, 26</i>(2), 221-249.</li>
+<li id="ref6" name="ref6">Kondrak, G. (2002). Determining Recurrent Sound Correspondences by Inducing Translational Models. In <i>Proceedings of COLING 2002</i> (pp. 1-7). Stroudsburg, PA: ACL.</li>
 </ol>

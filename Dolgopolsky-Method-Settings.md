@@ -8,7 +8,7 @@ This table contains the equivalence classes that the Dolgopolsky method uses to 
 
 ## References
 <ol>
-<li id="ref1">Dolgopolsky, A. H. (1986). A Probabilistic Hypothesis Concerning the Oldest Relationships among the Language Families in Northern Eurasia. In V. V. Shevoroshkin & T. L. Markey (Eds.) <i>Typology, Relationship, and Time: a Collection of Papers on Language Change and Relationship by Soviet Linguists</i> (pp. 27-50). Ann Arbor, MI: Karoma.</li>
-<li id="ref2">Baxter, W. H. & Ramer, A. M. (2000). Beyond Lumping and Splitting: Probabilistic Issues in Historical Linguistics. In C. Renfrew, A. McMahon, & L. Trask (Eds.) <i>Time Depth in Historical Linguistics</i> (pp. 167-188). Cambridge, MA: McDonald Institute for Archaeological Research.</li>
-<li id="ref3">List, J. (2012). LexStat: Automatic Detection of Cognates in Multilingual Wordlists. In <i>Proceedings of EACL 2012</i> (pp. 117-125). Stroudsburg, PA: ACL.</li>
+<li id="ref1" name="ref1">Dolgopolsky, A. H. (1986). A Probabilistic Hypothesis Concerning the Oldest Relationships among the Language Families in Northern Eurasia. In V. V. Shevoroshkin & T. L. Markey (Eds.) <i>Typology, Relationship, and Time: a Collection of Papers on Language Change and Relationship by Soviet Linguists</i> (pp. 27-50). Ann Arbor, MI: Karoma.</li>
+<li id="ref2" name="ref2">Baxter, W. H. & Ramer, A. M. (2000). Beyond Lumping and Splitting: Probabilistic Issues in Historical Linguistics. In C. Renfrew, A. McMahon, & L. Trask (Eds.) <i>Time Depth in Historical Linguistics</i> (pp. 167-188). Cambridge, MA: McDonald Institute for Archaeological Research.</li>
+<li id="ref3" name="ref3">List, J. (2012). LexStat: Automatic Detection of Cognates in Multilingual Wordlists. In <i>Proceedings of EACL 2012</i> (pp. 117-125). Stroudsburg, PA: ACL.</li>
 </ol>
