@@ -1,7 +1,7 @@
 The **Comparison settings** view contains all of the settings that are used to configure how word lists are compared.
 
 ## Alignment
-Cog utilizes a dynamic programming algorithm to align word pairs and compute their phonetic similarity. This algorithm works in a similar fashion to the Levenshtein distance algorithm, except instead of computing a simple edit distance, it computes a phonetic distance based on the phonological features of the segments.<sup><a href="#ref1">[1]</a></sup> Each feature is assigned a weight and each feature value is assigned a metric. The difference between the metrics of two feature values indicates their distance. All of these distances are weighted and combined to compute a single phonetic distance between a segment pair. In addition, the algorithm reduces the phonetic distance of regular sound correspondences and penalizes segments that are not in the same syllable position. The alignment algorithm used in Cog is based on Kondrak's ALINE algorithm.<sup><a href="#ref2">[2]</a></sup>
+Cog utilizes a dynamic programming algorithm to align word pairs and compute their phonetic similarity. This algorithm works in a similar fashion to the Levenshtein distance algorithm, except instead of computing a simple edit distance, it computes a phonetic distance based on the phonological features of the segments.<sup><a href="#ref1">[1]</a></sup> Each feature is assigned a weight and each feature value is assigned a metric. The difference between the metrics of two feature values indicates their distance. All of these distances are weighted and combined to compute a single phonetic distance between a segment pair. In addition, the algorithm can reduce the phonetic distance of regular sound correspondences and penalize segments that are not in the same syllable position. The alignment algorithm used in Cog is based on Kondrak's ALINE algorithm.<sup><a href="#ref2">[2]</a></sup>
 
 ### Alignment mode
 The alignment mode setting is used to configure what portions of a word pair, the alignment algorithm will attempt to align. Which mode to use is largely dependent on whether the words that will be compared are stems/roots. There are four modes: full, partial, beginning, and hybrid.
@@ -20,6 +20,12 @@ This mode is a combination of **Full** and **Partial**. The longer word will be 
 
 ### Enable expansion/compression
 If this setting is checked, then the alignment algorithm will attempt to align two segments with a single segment instead of indicating an insertion/deletion if the algorithm believes that it will result in a better overall alignment. Typically, this setting is disabled, because the syllabifier combines all segments at the same syllable position into a single complex segment. This allows the alignment algorithm to align complex segments, such as consonant clusters or diphthongs, to align with simple segments.
+
+### Reward segment pairs proportional to their frequency of correspondence
+If this setting is checked, then the alignment algorithm will reduce the phonetic distance for a segment pair based on how frequently the segments correspond in a particular variety pair. The more frequently the segments correspond, the greater the phonetic distance is reduced. The alignment algorithm uses the probability of correspondence for a segment pair to determine how much the phonetic distance is reduced. See the section on [likely cognate identification](Comparison-Settings#Likely-cognate-identification) below for more information on how the probability is computed.
+
+### Penalize segment pairs in different syllable positions
+If this setting is checked, then the alignment algorithm will increase the phonetic distance for a segment pair where each segment is in a different syllable position. This setting will cause the alignment algorithm to favor alignments where the segments are both onsets, codas, or nuclei for a syllable.
 
 ### Features
 This table contains the weights for features and feature values that are used to compute the phonetic distance between segments. The phonetic distance is computed according to the following formula:
