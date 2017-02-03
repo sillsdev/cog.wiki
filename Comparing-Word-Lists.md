@@ -35,7 +35,7 @@ This section contains all of the settings for identifying cognates. The **Initia
 
 In the **Blair** method, each segment pair in a word pair is assigned to category. These categories are based on if the segment pair is a regular correspondence and if they are considered "similar". Cog provides you with settings to either manually list the segments which are considered "similar", or specify a phonetic threshold. You can also specify which correspondences to ignore. The Blair method is often used for language survey as it is a good middle ground between the full Comparative method and simple inspection. You can find out more about how the Blair method works [here](http://surveywiki.info/index.php/Blair_Method).
 
-The **Phonetic** method is very simple. It determines cognates solely based on the phonetic similarity. If a word pair has a phonetic similarity that is meets the specified threshold, then the word pair is considered cognate.
+The **Phonetic** method is very simple. It determines cognates solely based on the phonetic similarity. If a word pair has a phonetic similarity that meets the specified threshold, then the word pair is considered cognate.
 
 The **Dolgopolsky** method determines cognates based on the number of segment pairs in a word pair that are in the same sound class. The default sound classes are the ones that the linguist Aharon Dolgopolsky identified as classes of sounds that tend to change into each other over time. Dolgopolsky posited that if each of the first two segment pairs (this is configurable in Cog) are in the same class, then the words are likely cognates.
 
