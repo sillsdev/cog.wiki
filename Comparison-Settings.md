@@ -40,12 +40,9 @@ If this setting is checked, then the alignment algorithm will increase the phone
 
 This table contains the weights for features and feature values that are used to compute the phonetic distance between segments. The phonetic distance is computed according to the following formula:
 
-<pre style="background-color:white;">
-<!--- Generated using http://latex.codecogs.com/gif.latex?\delta(p,q) = $\displaystyle\sum_{f \in R} \operatorname{diff}(p,q,f) \times \operatorname{weight}(f) -->
-<img src="delta-eq.gif" border="0"/>
-</pre>
+$$ \delta(p,q) = \displaystyle\sum\_{f \in R} \mathrm{diff}(p,q,f) \times \mathrm{weight}(f) $$
 
-where _p_ and _q_ are the segments to be compared, _R_ is the set of relevant features for the segments, and _diff_ is the difference between the weights of the feature values of the specified feature for the specified segments. If both segments are vowels, then the set of relevant features contains all of the features that have the **Vowel** column checked. If one or both of the segments are consonants, then the set of relevant features contains all of the features that have the **Consonant** column checked.
+where $p$ and $q$ are the segments to be compared, $R$ is the set of relevant features for the segments, and $\mathrm{diff}$ is the difference between the weights of the feature values of the specified feature for the specified segments. If both segments are vowels, then the set of relevant features contains all of the features that have the **Vowel** column checked. If one or both of the segments are consonants, then the set of relevant features contains all of the features that have the **Consonant** column checked.
 
 ### Contextual sound classes
 
